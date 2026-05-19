@@ -1,0 +1,27 @@
+{
+  "name": "pangeran-langit",
+  "version": "1.0.0",
+  "description": "Pangeran Langit / Tiny - AI Agent untuk otomatisasi airdrop massal",
+  "main": "src/worker.js",
+  "type": "module",
+  "scripts": {
+    "master": "node src/worker.js --role=master",
+    "worker": "node src/worker.js --role=worker",
+    "import-wallets": "node src/import_data.js",
+    "sync-emails": "node src/email_sync.js",
+    "test-queue": "node src/test_queue.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5",
+    "imapflow": "^1.0.164",
+    "mailparser": "^3.7.1",
+    "node-fetch": "^3.3.2",
+    "tough-cookie": "^4.1.4",
+    "set-cookie-parser": "^2.6.0",
+    "pino": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
